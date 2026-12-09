@@ -2,6 +2,8 @@
   "name": "dewey-desktop",
   "version": "1.0.0",
   "description": "Dewey — Calm, 100% on-device file organizer for Windows and Linux",
+  "author": "Sunny Sahsi <sahsisunny@gmail.com>",
+  "homepage": "https://sunnysahsi.com",
   "main": "dist-electron/main.js",
   "scripts": {
     "dev": "vite",
@@ -59,3 +61,4 @@
     "vite": "^6.0.5"
   }
 }
+
