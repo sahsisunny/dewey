@@ -1,0 +1,46 @@
+name: Dewey
+options:
+  bundleIdPrefix: com.sunnysahsi
+  deploymentTarget:
+    macOS: "26.0"
+packages:
+  Core:
+    path: Packages/Core
+targets:
+  Dewey:
+    type: application
+    platform: macOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: App/Dewey
+    dependencies:
+      - package: Core
+    entitlements:
+      path: App/Dewey/Dewey.entitlements
+    settings:
+      base:
+        PRODUCT_NAME: Dewey
+        PRODUCT_BUNDLE_IDENTIFIER: com.sunnysahsi.dewey
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: YES
+        MACOSX_DEPLOYMENT_TARGET: "26.0"
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Dewey"
+        INFOPLIST_KEY_LSApplicationCategoryType: "public.app-category.utilities"
+        INFOPLIST_KEY_NSHumanReadableCopyright: "Copyright © 2026 Sunny Sahsi. All rights reserved."
+      configs:
+        Release:
+          SWIFT_COMPILATION_MODE: wholemodule
+          DEAD_CODE_STRIPPING: YES
+schemes:
+  Dewey:
+    build:
+      targets:
+        Dewey: all
+    run:
+      config: Debug
+    archive:
+      config: Release
