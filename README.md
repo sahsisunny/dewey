@@ -15,9 +15,16 @@ A calm, 100% on-device macOS file organizer built with Swift 6 and SwiftUI. Dewe
 
 ## Download
 
-Grab the latest macOS disk image (`Dewey-1.0.0.dmg`) from [Releases](https://github.com/sahsisunny/dewey/releases/latest).
+Choose the installer for your operating system from [Releases (v1.0.0)](https://github.com/sahsisunny/dewey/releases/tag/v1.0.0):
 
-> **Note**: Because this build is not Apple-notarized yet, if macOS Gatekeeper blocks it on first launch, open **System Settings → Privacy & Security** and click **Open Anyway**, or right-click **Dewey.app → Open**.
+| Platform | File | Notes |
+| --- | --- | --- |
+| **macOS** (Apple Silicon / macOS 26+) | [`Dewey-1.0.0.dmg`](https://github.com/sahsisunny/dewey/releases/download/v1.0.0/Dewey-1.0.0.dmg) | Native SwiftUI app. Drag **Dewey.app** to **Applications**. |
+| **Windows** (10 / 11, x64) | [`Dewey.Setup.1.0.0.exe`](https://github.com/sahsisunny/dewey/releases/download/v1.0.0/Dewey.Setup.1.0.0.exe) | Windows NSIS installer. |
+| **Ubuntu / Kali / Debian** (amd64) | [`dewey-desktop_1.0.0_amd64.deb`](https://github.com/sahsisunny/dewey/releases/download/v1.0.0/dewey-desktop_1.0.0_amd64.deb) | Install with `sudo apt install ./dewey-desktop_1.0.0_amd64.deb`. |
+| **Linux (Universal)** | [`Dewey-1.0.0.AppImage`](https://github.com/sahsisunny/dewey/releases/download/v1.0.0/Dewey-1.0.0.AppImage) | `chmod +x Dewey-1.0.0.AppImage && ./Dewey-1.0.0.AppImage`. |
+
+> **macOS Gatekeeper Note**: Because this build is not Apple-notarized yet, if macOS Gatekeeper blocks it on first launch, open **System Settings → Privacy & Security** and click **Open Anyway**, or right-click **Dewey.app → Open**.
 
 ## Build from Source
 
