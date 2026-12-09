@@ -60,7 +60,8 @@ MOUNT_POINT=$(echo "$MOUNT_OUT" | grep -o '/Volumes/.*' | head -n 1)
 if [ -n "$MOUNT_POINT" ]; then
   SetFile -a C "$MOUNT_POINT" 2>/dev/null || true
 
-  osascript <<EOF
+  if [ -z "${CI:-}" ]; then
+    osascript <<EOF
 tell application "Finder"
   tell disk "$VOL_NAME"
     open
@@ -84,6 +85,7 @@ tell application "Finder"
   end tell
 end tell
 EOF
+  fi
 
   sync
   hdiutil detach "$MOUNT_POINT" >/dev/null

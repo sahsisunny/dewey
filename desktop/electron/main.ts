@@ -183,3 +183,4 @@ app.on('window-all-closed', () => {
   if (watcher) watcher.close();
   if (process.platform !== 'darwin') app.quit();
 });
+

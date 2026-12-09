@@ -119,3 +119,4 @@ test('clean up detects exact duplicate files without deleting', () => {
     assert.equal(items.filter((i) => i.category === 'duplicates').length, 1);
   });
 });
+

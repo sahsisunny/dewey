@@ -64,3 +64,4 @@ export interface PreviewData {
   textSnippet?: string;
   sizeBytes: number;
 }
+
