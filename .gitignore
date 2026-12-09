@@ -34,3 +34,9 @@ eval/
 *.swp
 *~
 
+# Cross-platform Electron desktop build
+desktop/node_modules/
+desktop/dist/
+desktop/dist-electron/
+desktop/release/
+
