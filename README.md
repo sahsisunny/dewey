@@ -37,3 +37,4 @@ To package a DMG:
 ## Developer
 
 Built by **Sunny Sahsi** · [sunnysahsi.com](https://sunnysahsi.com)
+
